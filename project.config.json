@@ -1,0 +1,9 @@
+{
+  "projectname": "方格之间",
+  "appid": "touristappid",
+  "compileType": "game",
+  "miniprogramRoot": "minigame/",
+  "setting": {
+    "es6": false
+  }
+}
